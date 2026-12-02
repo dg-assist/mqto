@@ -55,7 +55,11 @@ This work was conducted within the Austrian research project DG Assist (FFG proj
 
 ## Citation
 
-See [CITATION.cff](./CITATION.cff) for machine-readable citation metadata.
+If you use MQTO, please cite the ISWC 2026 Resource Track paper:
+
+> S. Bischof, F. Rötzer, E. Filtz, J. Xavier Parreira, S. Steyskal, S. Strommer: MQTO: A Connector Ontology for Cross-Domain Manufacturing Quality Troubleshooting. In: The Semantic Web – ISWC 2026, LNCS 17127, pp. 569–587. Springer (2027). DOI: [10.1007/978-3-032-42026-8_27](https://doi.org/10.1007/978-3-032-42026-8_27) · Preprint: [arXiv:2612.01852](https://arxiv.org/abs/2612.01852)
+
+To cite the ontology release itself, use the Zenodo DOI [10.5281/zenodo.19571023](https://doi.org/10.5281/zenodo.19571023). See [CITATION.cff](./CITATION.cff) for machine-readable citation metadata.
 
 ## License
 

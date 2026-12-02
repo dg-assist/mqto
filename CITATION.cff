@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this ontology, please cite it as below."
+message: "If you use this ontology, please cite the paper below."
 title: "Manufacturing Quality Troubleshooting Ontology"
 version: 1.0.0
 type: dataset
@@ -61,3 +61,37 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.19571023
     description: Zenodo archive
+preferred-citation:
+  type: conference-paper
+  title: "MQTO: A Connector Ontology for Cross-Domain Manufacturing Quality Troubleshooting"
+  authors:
+    - family-names: Bischof
+      given-names: Stefan
+      orcid: https://orcid.org/0000-0001-9521-8907
+    - family-names: Rötzer
+      given-names: Florian
+      orcid: https://orcid.org/0000-0003-2661-5575
+    - family-names: Filtz
+      given-names: Erwin
+      orcid: https://orcid.org/0000-0003-3445-0504
+    - family-names: Xavier Parreira
+      given-names: Josiane
+      orcid: https://orcid.org/0000-0002-3050-159X
+    - family-names: Steyskal
+      given-names: Simon
+      orcid: https://orcid.org/0000-0002-5183-2486
+    - family-names: Strommer
+      given-names: Stephan
+      orcid: https://orcid.org/0009-0009-9349-9683
+  collection-title: "The Semantic Web – ISWC 2026"
+  collection-type: proceedings
+  conference:
+    name: "International Semantic Web Conference (ISWC 2026)"
+  publisher:
+    name: Springer
+  volume: 17127
+  start: 569
+  end: 587
+  year: 2027
+  doi: 10.1007/978-3-032-42026-8_27
+  url: https://arxiv.org/abs/2612.01852
